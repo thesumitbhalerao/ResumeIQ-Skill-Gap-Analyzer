@@ -1,0 +1,4 @@
+streamlit>=1.54.0
+pymupdf
+python-docx
+pandas
